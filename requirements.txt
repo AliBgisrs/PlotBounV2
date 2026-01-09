@@ -1,0 +1,9 @@
+streamlit
+streamlit-drawable-canvas
+tifffile
+imagecodecs
+shapely
+geopandas
+rasterio
+numpy
+Pillow
